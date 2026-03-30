@@ -263,7 +263,7 @@ python src/exporter.py --input /tmp/yt_structured.md --title "[TITLE]" --format 
 
 **PDF (3):**
 ```bash
-DYLD_LIBRARY_PATH=/opt/homebrew/lib:$DYLD_LIBRARY_PATH python src/exporter.py --input /tmp/yt_structured.md --title "[TITLE]" --format pdf
+DYLD_LIBRARY_PATH=/opt/homebrew/lib:$DYLD_LIBRARY_PATH python src/pdf_designer.py --input /tmp/yt_structured.md --title "[TITLE]" --url "$ARGUMENTS"
 ```
 
 완료 후 저장 경로 또는 Notion URL을 사용자에게 알려주세요.
